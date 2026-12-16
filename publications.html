@@ -459,6 +459,50 @@
         <h1>Preprints</h1>
         <div class="publication">
           <input
+            id="Data-Driven Connected Components on Homogeneous Spaces"
+            class="toggle"
+            type="checkbox"
+          />
+          <label
+            for="Data-Driven Connected Components on Homogeneous Spaces"
+            class="publication-label"
+          >
+            <h3 class="publication-title">
+              Data-Driven Connected Components on Homogeneous Spaces
+            </h3>
+            <p>
+              <b><a href="https://nickyjvandenberg.com/">Nicky J. van den Berg</a></b>,
+              <b>Finn Sherry</b>, 
+              <a href="https://rduits.win.tue.nl/">Remco Duits</a>
+            </p>
+            <div class="publication-footer">
+              <div class="horizontal-links">
+                <a href="https://arxiv.org/abs/" target="_blank">🔓arXiv</a>
+                •
+                <a href="https://github.com/NickyvdBerg/DataDrivenConnectedComponents" target="_blank">🧑‍💻code</a>
+              </div>
+              <span class="publication-year">2026</span>
+            </div>
+          </label>
+
+          <div class="publication-summary">
+            <p>
+              We develop a new algorithm to identify δ-connected components in homogeneous spaces.
+              Elements belong to the same δ-connected component if a chain joins them where each step has length at most δ.
+              The new algorithm is data-driven, e.g., movement along line structures is stimulated.
+              The presented algorithm relies on a single dilation of a morphological dilation PDE, enriched with a cost function to include the data term, which ensures the accuracy of the solution.
+              We prove that the algorithm finds all δ-connected components in the lifted data.
+              Additionally, we theoretically motivate that previous data-driven Riemannian metric approximations are not accurate enough for our purposes.
+
+              In the experiments, we apply the data-driven δ-connected components to fundus images.
+              These images require processing in the homogeneous space of positions and orientations, where crossing vessels are separated.
+              Including a data-driven cost function in the morphological dilation PDE improves the identification of vascular trees compared to a constant cost function, as the geodesic fronts are steered along the lifted blood vessels.
+            </p>
+          </div>
+        </div>
+
+        <div class="publication">
+          <input
             id="Multi-Scale Roto-Translational Total Variation"
             class="toggle"
             type="checkbox"
