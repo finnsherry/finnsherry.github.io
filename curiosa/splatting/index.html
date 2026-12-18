@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curiosa: Higher Order Gaussian Splatting</title>
+    <link rel="icon" href="/content/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+    <script type="module" src='main.js' defer></script>
+    <link rel="stylesheet" href="/utils/katex/katex.min.css">
+    <script defer src="/utils/katex/katex.min.js"></script>
+    <script defer src="/utils/katex/contrib/auto-render.min.js" onload="renderMathInElement(document.body);"></script>
+</head>
+
+<body>
+    <header>
+        <div id="nav">
+            <a class="navlink" href="/">Home</a>
+            <a class="navlink" href="/publications">Publications</a>
+            <!-- <a class="navlink" href="/teaching">Teaching</a> -->
+            <a class="navlink" href="/curiosa">Curiosa</a>
+        </div>
+        <a id="home" href="/">Finn Sherry</a>
+        <button id="colourbutton">
+            🌙
+        </button>
+        <button id="navbutton" onclick="toggleNav()">
+            •••
+        </button>
+        <script>
+            function toggleNav() {
+                document.getElementById("nav").classList.toggle('expand')
+            }
+
+            const root = document.documentElement;
+            const storedScheme = localStorage.getItem('scheme');
+            const colourButton = document.getElementById("colourbutton");
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            const scheme = storedScheme || (prefersDark ? 'dark' : 'light');
+
+            applyScheme(scheme);
+
+            colourButton.addEventListener("click", () => {
+                const current = root.dataset.scheme === 'dark' ? 'dark' : 'light';
+                const next = current === 'dark' ? 'light' : 'dark';
+                applyScheme(next);
+                localStorage.setItem('scheme', next);
+            });
+
+            function applyScheme(scheme) {
+                root.dataset.scheme = scheme
+                colourButton.textContent = scheme === "dark" ? "☀️" : "🌙";
+            }
+        </script>
+    </header>
+
+    <main>
+        <div class="content-container">
+            <h1>Higher Order Gaussian Splatting</h1>
+            <p>
+                We recently introduced Higher Order Gaussian Splatting (🐷 HOGS 🐷,
+                <a href="https://arxiv.org/abs/" target="_blank">🔓arXiv</a>,
+                <a href="https://github.com/finnsherry/HOGS" target="_blank">🧑‍💻code</a>).
+                Splatting can be used to get a sparse representation of dense data such as images and volumes.
+                Such a sparse representation could be useful for e.g. compression or geometric interpretability.
+            </p>
+            <p>
+
+            </p>
+        </div>
+    </main>
+</body>
+
+</html>
