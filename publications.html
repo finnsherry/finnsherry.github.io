@@ -459,6 +459,51 @@
         <h1>Preprints</h1>
         <div class="publication">
           <input
+            id="Higher Order Gaussian Splatting"
+            class="toggle"
+            type="checkbox"
+          />
+          <label
+            for="Higher Order Gaussian Splatting"
+            class="publication-label"
+          >
+            <h3 class="publication-title">
+              🐷 Higher Order Gaussian Splatting 🐷
+            </h3>
+            <p>
+              <b>Finn Sherry</b>,
+              <a href="https://bmnsmets.com/">Bart Smets</a>
+            </p>
+            <div class="publication-footer">
+              <div class="horizontal-links">
+                <a href="https://arxiv.org/abs/2612.30342" target="_blank">🔓arXiv</a>
+                •
+                <a href="https://github.com/finnsherry/HOGS" target="_blank">🧑‍💻code</a>
+              </div>
+              <span class="publication-year">2026</span>
+            </div>
+          </label>
+
+          <div class="publication-summary">
+            <p>
+              Gaussian splatting is a technique initially developed to reconstruct 3D scenes from 2D views and to allow real-time rendering of these scenes.
+              Since its introduction in 2023, many extensions have been proposed.
+              Recently, splatting has been used to generate sparse representations of dense data by directly fitting on that data, removing the multi-view reconstruction aspect.
+              These representations can be used in manifold ways, including for compression and real-time rendering.
+              Another interesting application of splatting is as representations that are more geometrically interpretable than a dense grid.
+              The transformer architecture is a natural choice for processing splats, where splats can be treated as tokens.
+              Since the cost of the attention mechanism scales quadratically in the number of tokens, it makes sense to increase the complexity of individual splats so that the same reconstruction quality can be achieved with fewer splats.
+            </p>
+            <p>
+              Taking inspiration from Gaussian-Hermite moments and the Hermite transform, we introduce higher order Gaussian splatting (HOGS).
+              Gaussian splats are multiplied by stacks of Hermite polynomials, which can represent primitive shapes such as blobs, edges, and lines.
+              We test HOGS on a 2D and a 3D super-resolution task; the addition of the higher order polynomials improves the reconstruction quality at equal splat count. 
+            </p>
+          </div>
+        </div>
+
+        <div class="publication">
+          <input
             id="Data-Driven Connected Components on Homogeneous Spaces"
             class="toggle"
             type="checkbox"
